@@ -1,6 +1,6 @@
 {
   "overall": "partial_outage",
-  "checkedAt": "2026-12-02T10:45:45.166Z",
+  "checkedAt": "2026-12-02T11:01:18.876Z",
   "message": "Detectamos problemas en una parte del servicio.",
   "components": [
     {
@@ -1089,14 +1089,14 @@
       },
       {
         "date": "2026-12-02",
-        "checks": 45,
+        "checks": 46,
         "failed": {
-          "status_page": 45,
+          "status_page": 46,
           "public_site": 0,
           "meeting_api": 0,
           "alternate_domain": 0
         },
-        "failedChecks": 45,
+        "failedChecks": 46,
         "overall": "major_outage"
       }
     ]
